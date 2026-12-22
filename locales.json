@@ -1,0 +1,18 @@
+{
+  "ru": {
+    "bot_started": "Бот запущен | {nick}",
+    "lang_changed": "Язык бота изменен на Русский 🇷🇺",
+    "only_mod": "Эта команда только для модераторов и стримера.",
+    "fill_args": "⚠️ @{user}, укажите название игры!",
+    "game_changed": "🎮 Игра изменена на: {game}",
+    "reminder": "Подписывайтесь на соцсети канала: {link}"
+  },
+  "en": {
+    "bot_started": "Bot started | {nick}",
+    "lang_changed": "Bot language switched to English 🇺🇸",
+    "only_mod": "This command is for moderators and the broadcaster only.",
+    "fill_args": "⚠️ @{user}, please specify the game name!",
+    "game_changed": "🎮 Game changed to: {game}",
+    "reminder": "Follow our social media: {link}"
+  }
+}

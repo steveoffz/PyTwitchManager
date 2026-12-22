@@ -1,0 +1,22 @@
+{
+  "bot_token": "oauth:YOUR_BOT_TOKEN",
+  "streamer_token": "YOUR_STREAMER_TOKEN",
+  "channel": "your_channel_name",
+  "prefix": "!",
+  "language": "en",
+  "reminder": {
+    "interval_seconds": 300,
+    "min_messages": 3
+  },
+  "links": {
+    "discord": "https://discord.gg...",
+    "roblox": "https://roblox.com...",
+    "steam": "https://steamcommunity.com...",
+    "youtube": "https://youtube.com..."
+  },
+  "banned_words": [
+    "негр", "пидорас", "пидор", "даун", "куколд", "пидр",
+    "нигер", "ниггер", "чурка", "хохол", "хач", "даунич",
+    "nigger", "nigga", "faggot", "fag", "retard", "cuck", "tranny", "kike", "chink", "spic"
+  ]
+}
