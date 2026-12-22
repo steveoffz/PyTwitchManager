@@ -13,8 +13,8 @@ An asynchronous, customizable Twitch chat bot built with Python and `twitchio`. 
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com
-   cd Twitch-Multilang-Bot
+   git clone https://github.com/steveoffz/PyTwitchManager
+   cd PyTwitchManager
    ```
 
 2. **Install dependencies:**
